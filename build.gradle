@@ -1,0 +1,19 @@
+plugins {
+    id 'java'
+}
+
+group = 'your.group.name'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'io.appium:java-client:8.5.1'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+test {
+    useJUnit()
+}
