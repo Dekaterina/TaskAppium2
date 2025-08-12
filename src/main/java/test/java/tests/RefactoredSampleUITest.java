@@ -1,4 +1,4 @@
-package tests;
+package test.java.tests;
 
 import io.appium.java_client.android.AndroidDriver;
 import org.junit.After;
@@ -33,6 +33,19 @@ public class RefactoredSampleUITest {
         page.enterText("Hello World");
         page.clickSubmit();
         assert page.getResultText().equals("Submitted: Hello World");
+    }
+
+    @Test
+    public void testEmptyStringSubmission() {
+        page.enterText(""); // Ввод пустой строку
+        page.clickSubmit();
+        assert page.getResultText().isEmpty();
+    }
+
+    @Test
+    public void testOpenNewActivity() {
+        page.clickOpenNewActivityButton(); // Переход в новую активность
+        assert page.isNewActivityDisplayed();
     }
 
     @After

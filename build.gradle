@@ -12,6 +12,7 @@ repositories {
 dependencies {
     implementation 'io.appium:java-client:8.5.1'
     testImplementation 'junit:junit:4.13.2'
+    implementation 'org.seleniumhq.selenium:selenium-support:4.10.0' // Актуальная версия на момент написания
 }
 
 test {
