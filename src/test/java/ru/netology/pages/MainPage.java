@@ -1,4 +1,4 @@
-package pages;
+package ru.netology.pages;
 
 import io.appium.java_client.android.AndroidDriver;
 import io.appium.java_client.pagefactory.AndroidFindBy;
@@ -35,4 +35,13 @@ public class MainPage {
     public String getResultText() {
         return resultText.getText();
     }
+
+    public void clickOpenNewActivityButton() {
+    }
+
+    public boolean isNewActivityDisplayed() {
+
+        return false;
+    }
 }
+

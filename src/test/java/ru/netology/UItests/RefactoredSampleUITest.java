@@ -1,11 +1,11 @@
-package test.java.tests;
+package ru.netology.UItests;
 
 import io.appium.java_client.android.AndroidDriver;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
 import org.openqa.selenium.remote.DesiredCapabilities;
-import pages.MainPage;
+import ru.netology.pages.MainPage;
 
 import java.net.MalformedURLException;
 import java.net.URL;
